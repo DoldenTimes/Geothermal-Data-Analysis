@@ -1,0 +1,11 @@
+well,survey_date_label,T_source,T_comment,P_source,P_comment,T_StableFlag,P_StableFlag,design_source,feedzone_quality_tags,feedzone_unit_labels,track_z_unit
+WELL-1,2015-07-29,,,,,True,True,Synthetic data,MEDIUM/MEDIUM,m/m,masl
+WELL-2,2015-07-29,,,,,True,True,Synthetic data,LOW/HIGH/MEDIUM,m/m,masl
+WELL-3,2015-07-29,,,,,True,True,Synthetic data,HIGH/MEDIUM,m/m,masl
+WELL-4,2015-07-29,,,,,True,True,Synthetic data,MEDIUM,m/m,masl
+WELL-5,2015-07-29,,,,,True,True,Synthetic data,MEDIUM/MEDIUM,m/m,masl
+WELL-6,2015-07-29,,,,,True,True,Synthetic data,HIGH/HIGH,m/m,masl
+WELL-7,2015-07-29,,,,,True,True,Synthetic data,HIGH/HIGH,m/m,masl
+WELL-8,2015-07-29,,,,,True,True,Synthetic data,HIGH,m/m,masl
+WELL-9,2015-07-29,,,,,True,True,Synthetic data,LOW/MEDIUM,m/m,masl
+WELL-10,2015-07-29,,,,,True,True,Synthetic data,Synthetic,m/m,masl

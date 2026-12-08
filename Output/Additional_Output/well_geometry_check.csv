@@ -1,0 +1,11 @@
+well,wellhead_mRL,model_surface_mRL,wellhead_minus_surface_m,max_horizontal_deviation_m,nearest_fault,dist_nearest_fault_m,nearest_water_body,dist_nearest_water_body_m,dist_Lake_Tarawera_m,dist_Tarawera_River_m,dist_river_m,dist_Fault_1_m,dist_Fault_2_m,dist_Fault_3_m,own_column_search,wellhead_column_from_block_file
+WELL-1,15.0,120.0,-105.0,0.0,Fault 2,2141.0,river,96.0,7892.0,116.0,96.0,3583.0,2141.0,3545.0,arg,arg
+WELL-2,225.0,260.0,-35.0,0.0,Fault 3,125.0,Tarawera River,1906.0,6495.0,1906.0,2459.0,250.0,1662.0,125.0,ajf,ajf
+WELL-3,164.0,180.0,-16.0,0.0,Fault 1,378.0,Tarawera River,828.0,5892.0,828.0,1356.0,378.0,1056.0,1051.0,asd,asd
+WELL-4,340.0,340.0,0.0,0.0,Fault 3,50.0,river,3125.0,9815.0,3801.0,3125.0,3290.0,1354.0,50.0,aop,aop
+WELL-5,93.0,140.0,-47.0,0.0,Fault 2,855.0,river,345.0,6978.0,800.0,345.0,2294.0,855.0,2541.0,arc,arc
+WELL-6,147.0,160.0,-13.0,0.0,Fault 1,113.0,Tarawera River,424.0,4701.0,424.0,1626.0,113.0,1348.0,1791.0,aph,aph
+WELL-7,190.0,240.0,-50.0,0.0,Fault 2,349.0,Tarawera River,858.0,5092.0,858.0,1243.0,1122.0,349.0,2832.0,apk,apk
+WELL-8,176.0,260.0,-84.0,999.7,Fault 1,950.0,Tarawera River,235.0,3247.0,235.0,2645.0,950.0,2432.0,1785.0,ana,ana
+WELL-9,174.0,220.0,-46.0,867.6,Fault 2,269.0,river,1488.0,7348.0,1901.0,1488.0,1145.0,269.0,684.0,ajj,ajj
+WELL-10,260.0,260.0,0.0,0.0,Fault 3,226.0,Tarawera River,1337.0,5904.0,1337.0,2213.0,365.0,1789.0,226.0,arz,arz

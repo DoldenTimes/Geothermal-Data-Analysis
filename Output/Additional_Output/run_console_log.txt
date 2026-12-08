@@ -1,0 +1,18 @@
+Natural-state analysis, dataset Baseline/Teaching_Model_3D
+IF97 validation passed: Region 4 (3 verification points, 0.0001 K) and Region 1 (3 points)
+inventory: 18 rows; 0 files fell back to out_of_scope
+grid: 398 columns, 69 layers, 398 surface entries; unparsed vertex lines 0; layers tile without gaps: True
+wells in group order: ['WELL-1', 'WELL-2', 'WELL-3', 'WELL-4', 'WELL-5', 'WELL-6', 'WELL-7', 'WELL-8', 'WELL-9', 'WELL-10']
+dat/json cross-check: 38 files, max diff 0.0, name/content mismatches 0, irregular names 5
+gauge-verified wells ['WELL-2', 'WELL-3']; feed-zone trend RMS 0.29 bar; tolerance 3.00 bar
+  WELL-1: probably natural state (medium); no gauge, no flow record; feed-zone pressures lie on the verified trend
+  WELL-2: natural state (high); survey P at the gauge elevation matches the first gauge reading (2014-01-01, before or at first field production) within 0.2 bar
+  WELL-3: natural state (high); survey P at the gauge elevation matches the first gauge reading (2014-01-01, before or at first field production) within 0.2 bar
+  WELL-4: probably natural state (medium); injector: feed-zone temperature is below the injectate temperature 78.3 degC (from enthalpy 335.0 kJ/kg), so injection would show as warming and none is seen; no gauge; feed-zone pressures lie on the verified trend
+  WELL-5: probably natural state (low); injector: feed-zone temperature exceeds the injectate temperature 77.0 degC (from enthalpy 335.0 kJ/kg), so cooling could be hidden
+  WELL-6: probably natural state (medium); no gauge, no flow record; feed-zone pressures lie on the verified trend
+  WELL-7: probably natural state (medium); no gauge, no flow record; feed-zone pressures lie on the verified trend
+  WELL-8: probably natural state (medium); injector: feed-zone temperature is below the injectate temperature 77.5 degC (from enthalpy 335.0 kJ/kg), so injection would show as warming and none is seen; no gauge; feed-zone pressures lie on the verified trend
+  WELL-9: probably natural state (medium); gauge misses by more than the precision but feed-zone pressures lie on the verified trend
+  WELL-10: probably natural state (medium); gauge starts 2020-01-01, after field production began (2014-01-01), so it is not a pre-production reading; feed-zone pressures lie on the verified trend
+targets: 266 rows; own point-in-polygon block differs from block file at 0 points (boundary-elevation ties are resolved against the block file)

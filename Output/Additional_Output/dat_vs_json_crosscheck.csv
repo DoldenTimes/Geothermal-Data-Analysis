@@ -1,0 +1,39 @@
+file,well,quantity,n_dat,n_json,n_matching,max_abs_diff,reference_date,sign_convention,irregular_name,note
+Wel10_-250.0_transient_pressure.dat,WELL-10,-250.0_transient_pressure,6,6,6,0.0,2014-01-01,same sign as json,True,max time mismatch 0.001 yr
+Wel10_downhole_pressure.dat,WELL-10,downhole_pressure,17,17,17,0.0,,value elevation_mRL,True,
+Wel10_downhole_temperature.dat,WELL-10,downhole_temperature,17,17,17,0.0,,value elevation_mRL,True,
+Wel10_production_mass_flow.dat,WELL-10,production_mass_flow,62,62,62,0.0,2013-12-31,dat = -json,True,max time mismatch 0.003 yr
+Wel10_transient_enthalpy.dat,WELL-10,transient_enthalpy,11,11,11,0.0,2014-01-01,same sign as json,True,max time mismatch 0.002 yr
+Well1_downhole_pressure.dat,WELL-1,downhole_pressure,19,19,19,0.0,,value elevation_mRL,False,
+Well1_downhole_temperature.dat,WELL-1,downhole_temperature,19,19,19,0.0,,value elevation_mRL,False,
+Well2_-750.0_transient_pressure.dat,WELL-2,-750.0_transient_pressure,12,12,12,0.0,2014-01-01,same sign as json,False,max time mismatch 0.001 yr
+Well2_downhole_pressure.dat,WELL-2,downhole_pressure,33,33,33,0.0,,value elevation_mRL,False,
+Well2_downhole_temperature.dat,WELL-2,downhole_temperature,33,33,33,0.0,,value elevation_mRL,False,
+Well2_production_mass_flow.dat,WELL-2,production_mass_flow,133,133,133,0.0,2014-01-01,dat = -json,False,max time mismatch 0.004 yr
+Well2_transient_enthalpy.dat,WELL-2,transient_enthalpy,23,23,23,0.0,2014-01-01,same sign as json,False,max time mismatch 0.002 yr
+Well3_-550.0_transient_pressure.dat,WELL-3,-550.0_transient_pressure,12,12,12,0.0,2014-01-01,same sign as json,False,max time mismatch 0.001 yr
+Well3_downhole_pressure.dat,WELL-3,downhole_pressure,30,30,30,0.0,,value elevation_mRL,False,
+Well3_downhole_temperature.dat,WELL-3,downhole_temperature,30,30,30,0.0,,value elevation_mRL,False,
+Well3_production_mass_flow.dat,WELL-3,production_mass_flow,133,133,133,0.0,2014-01-01,dat = -json,False,max time mismatch 0.004 yr
+Well3_transient_enthalpy.dat,WELL-3,transient_enthalpy,23,23,23,0.0,2014-01-01,same sign as json,False,max time mismatch 0.002 yr
+Well4_downhole_pressure.dat,WELL-4,downhole_pressure,22,22,22,0.0,,value elevation_mRL,False,
+Well4_downhole_temperature.dat,WELL-4,downhole_temperature,22,22,22,0.0,,value elevation_mRL,False,
+Well4_injection_enthalpy.dat,WELL-4,injection_enthalpy,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well4_injection_mass_flow.dat,WELL-4,injection_mass_flow,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well5_downhole_pressure.dat,WELL-5,downhole_pressure,26,26,26,0.0,,value elevation_mRL,False,
+Well5_downhole_temperature.dat,WELL-5,downhole_temperature,26,26,26,0.0,,value elevation_mRL,False,
+Well5_injection_enthalpy.dat,WELL-5,injection_enthalpy,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well5_injection_mass_flow.dat,WELL-5,injection_mass_flow,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well6_downhole_pressure.dat,WELL-6,downhole_pressure,28,28,28,0.0,,value elevation_mRL,False,
+Well6_downhole_temperature.dat,WELL-6,downhole_temperature,28,28,28,0.0,,value elevation_mRL,False,
+Well7_downhole_pressure.dat,WELL-7,downhole_pressure,32,32,32,0.0,,value elevation_mRL,False,
+Well7_downhole_temperature.dat,WELL-7,downhole_temperature,32,32,32,0.0,,value elevation_mRL,False,
+Well8_downhole_pressure.dat,WELL-8,downhole_pressure,29,29,29,0.0,,value elevation_mRL,False,
+Well8_downhole_temperature.dat,WELL-8,downhole_temperature,29,29,29,0.0,,value elevation_mRL,False,
+Well8_injection_enthalpy.dat,WELL-8,injection_enthalpy,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well8_injection_mass_flow.dat,WELL-8,injection_mass_flow,133,133,133,0.0,2014-01-01,same sign as json,False,max time mismatch 0.004 yr
+Well9_-675.0_transient_pressure.dat,WELL-9,-675.0_transient_pressure,12,12,12,0.0,2014-01-01,same sign as json,False,max time mismatch 0.001 yr
+Well9_downhole_pressure.dat,WELL-9,downhole_pressure,30,30,30,0.0,,value elevation_mRL,False,
+Well9_downhole_temperature.dat,WELL-9,downhole_temperature,30,30,30,0.0,,value elevation_mRL,False,
+Well9_production_mass_flow.dat,WELL-9,production_mass_flow,133,133,133,0.0,2014-01-01,dat = -json,False,max time mismatch 0.004 yr
+Well9_transient_enthalpy.dat,WELL-9,transient_enthalpy,23,23,23,0.0,2014-01-01,same sign as json,False,max time mismatch 0.002 yr

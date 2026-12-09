@@ -1,0 +1,11 @@
+well,ns_verdict,ns_confidence,reason,fz_max_abs_resid_bar,trend_tol_bar,on_trend,injector,gauge_diff
+WELL-1,probably natural state,medium,no gauge; feed-zone pressures on trend (max residual 2.46 bar <= 3.00),2.46,3.0,True,False,
+WELL-2,natural state,high,"survey matches the first gauge reading (diff -0.10 bar, within +/-0.1 bar rounding)",0.4,3.0,True,False,-0.1
+WELL-3,natural state,high,"survey matches the first gauge reading (diff -0.10 bar, within +/-0.1 bar rounding)",0.42,3.0,True,False,-0.1
+WELL-4,probably natural state,medium,"no gauge; feed-zone pressures on trend (max residual 2.03 bar <= 3.00); injector with formation colder than injectate at the feed zone, no injection signature",2.03,3.0,True,True,
+WELL-5,probably natural state,low,"injector: formation not colder than injectate at the feed zone(s) (hotter, hotter), so cooling by injection could be hidden",0.43,3.0,True,True,
+WELL-6,probably natural state,medium,no gauge; feed-zone pressures on trend (max residual 0.83 bar <= 3.00),0.83,3.0,True,False,
+WELL-7,probably natural state,medium,no gauge; feed-zone pressures on trend (max residual 1.53 bar <= 3.00),1.53,3.0,True,False,
+WELL-8,probably natural state,medium,"no gauge; feed-zone pressures on trend (max residual 1.58 bar <= 3.00); injector with formation colder than injectate at the feed zone, no injection signature",1.58,3.0,True,True,
+WELL-9,probably natural state,medium,gauge misses by +2.05 bar (> rounding) but feed-zone pressures lie on the trend (max residual 0.53 bar <= 3.00),0.53,3.0,True,False,2.05
+WELL-10,probably natural state,medium,no pre-production gauge reading (first gauge 2020-01-01 postdates field production); feed-zone pressures on trend (max residual 1.29 bar <= 3.00),1.29,3.0,True,False,8.0

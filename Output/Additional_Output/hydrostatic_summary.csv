@@ -1,0 +1,7 @@
+band,group,n_windows,total_length_m,ratio_min,ratio_median,ratio_max,rho_implied_min,rho_implied_max
+cased,all wells,9,6771.0,1.02,1.175,1.551,1020.757,1340.927
+cased,cold wells (Tmax<100 C),2,1906.0,1.02,1.033,1.046,1020.757,1036.234
+cased,hot wells,7,4865.0,1.061,1.207,1.551,1037.093,1340.927
+open,all wells,16,15066.2,0.994,1.02,1.161,867.187,1003.879
+open,cold wells (Tmax<100 C),2,1966.1,0.994,1.007,1.02,978.928,1003.879
+open,hot wells,14,13100.1,0.998,1.021,1.161,867.187,962.669

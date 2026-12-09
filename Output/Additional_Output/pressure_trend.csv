@@ -1,0 +1,2 @@
+form,n_points,wells,z_min_mRL,z_max_mRL,rms_residual_bar,tolerance_bar,fits_within_resolution,coef_a2,coef_a1,coef_a0
+quadratic,5,WELL-2 WELL-3,-1910.0,-260.0,0.323,3.0,False,2.249925e-06,-8.268373e-02,34.548464

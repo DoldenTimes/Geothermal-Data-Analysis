@@ -1,5 +1,0 @@
-group,band,median_ratio,min_ratio,max_ratio,n_windows
-all wells,cased,1.175,1.02,1.551,9
-cold wells (Tmax<100),cased,1.034,1.02,1.048,2
-all wells,open,1.019,0.997,1.118,16
-cold wells (Tmax<100),open,1.01,0.998,1.021,2

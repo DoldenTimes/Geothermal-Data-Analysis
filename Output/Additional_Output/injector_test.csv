@@ -1,0 +1,5 @@
+well,test_level,test_mid_mRL,P_bar,injectate_enthalpy_kJkg,iso_section_near_injectate_T,enthalpy_min_kJkg,enthalpy_max_kJkg,injectate_T_degC,formation_T_degC,formation_minus_injectate_degC,unc_degC,class,injection_first_date,median_flow_kgs
+WELL-4,feed zone 1,-655.0,91.7,335.0,False,334.9,335.0,78.27,27.3,-50.97,2.0,colder,2014-01-01,95.7
+WELL-5,feed zone 1,-1325.0,148.1,335.0,False,334.9,335.0,77.19,147.3,70.11,2.0,hotter,2014-01-01,95.7
+WELL-5,feed zone 2,-1525.0,166.3,335.0,False,334.9,335.0,76.84,144.8,67.96,2.0,hotter,2014-01-01,95.7
+WELL-8,feed zone 1,-1125.0,132.0,335.0,False,334.9,335.0,77.5,63.9,-13.6,2.0,colder,2014-01-01,95.7

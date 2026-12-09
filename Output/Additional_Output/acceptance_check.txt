@@ -1,8 +1,8 @@
-PASS  I1   18 inventory rows, all roles valid and paths present
+PASS  I1   25 inventory rows, all roles valid and paths present
 PASS  I1   every Baseline file is covered by the inventory
 PASS  F1   all 14 required files present in their folders
 PASS  F1   all standard figure types present
-PASS  F2   figure index lists 21 files covering ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7']
+PASS  F2   figure index lists 23 files covering ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7']
 PASS  F2   every Calibration_Input figure is indexed
 PASS  F3   no standard file is misplaced
 PASS  F3   Calibration_Input holds only standard files
@@ -26,7 +26,7 @@ PASS  D1   all 160 well_summary values match the §4.4 definitions
 PASS  W1   weights valid
 PASS  W2   ns_confidence takes 3 values across wells
 PASS  W3   weights follow §5.5; verdict and confidence agree across files
-PASS  R1   0/379 report numbers (0%) not found in any output table; first: []
+PASS  R1   6/420 report numbers (1%) not found in any output table; first: ['6771', '4865', '15066.2', '1966.1', '13100.1', '266']
 PASS  R2   analysis script writes the report
 PASS  R4   no unfilled template text in the report
 PASS  P1   process log has prompt, departures and acceptance check

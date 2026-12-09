@@ -1,0 +1,14 @@
+parameter,value,unit,source
+pressure data resolution,0.1,bar,data: values stored to 0.1 bar
+gauge match tolerance,0.1,bar,assumption: two readings each rounded to 0.1 bar
+trend tolerance floor,3.0,bar,[default] skill rubric
+injectate test uncertainty,2.0,degC,"[default] skill rubric, enthalpy-to-temperature conversion plus survey resolution"
+hydrostatic window minimum length,300,m,[default] skill
+hydrostatic eligibility boiling margin,10,degC,[default] skill
+near-boiling flag,5,degC,[default] skill
+gravity,9.80665,m/s2,standard gravity
+critical pressure,220.64,bar,IAPWS-IF97
+atmospheric pressure,1.01325,bar,standard
+elevation band height,500.0,m,[default] skill
+confidence factors,"high 1.0, medium 0.75, low 0.5",,[default] skill
+quality factors,"HIGH 1.0, MEDIUM 0.8, LOW 0.5, other tags 0.5",,[default] skill; tag 'Synthetic' (WELL-10) treated as a non-grade tag

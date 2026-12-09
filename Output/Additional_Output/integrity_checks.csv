@@ -1,0 +1,127 @@
+check,well,result,detail
+survey within track,WELL-1,PASS,survey 15 to -1672 mRL; track 15 to -1672 mRL
+survey reaches wellhead,WELL-1,PASS,top survey point 15 mRL vs wellhead 15 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-1,PASS,deepest survey point -1672 mRL vs track bottom -1672 mRL
+feed zone 1 within track,WELL-1,PASS,-1320 to -1355 mRL (MEDIUM)
+feed zone 1 within slotted liner,WELL-1,PASS,liner -950 to -1672 mRL
+feed zone 2 within track,WELL-1,PASS,-1440 to -1490 mRL (MEDIUM)
+feed zone 2 within slotted liner,WELL-1,PASS,liner -950 to -1672 mRL
+casing top = wellhead = first track point,WELL-1,PASS,"casing top 15, track top 15"
+liner bottom = track bottom,WELL-1,PASS,"liner bottom -1672, track bottom -1672"
+casing and liner overlap,WELL-1,PASS,liner top -950 >= casing shoe -1000
+own column search = well-to-block file,WELL-1,PASS,0/19 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-1,PASS,0/19 points outside their block's layer
+wellhead below / at model surface,WELL-1,PASS,"wellhead 15 mRL, model surface 120 mRL"
+survey within track,WELL-2,PASS,survey 225 to -2348 mRL; track 225 to -2348 mRL
+survey reaches wellhead,WELL-2,PASS,top survey point 225 mRL vs wellhead 225 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-2,PASS,deepest survey point -2348 mRL vs track bottom -2348 mRL
+feed zone 1 within track,WELL-2,PASS,-250 to -270 mRL (LOW)
+feed zone 1 within slotted liner,WELL-2,PASS,liner -50 to -2348 mRL
+feed zone 2 within track,WELL-2,PASS,-720 to -770 mRL (HIGH)
+feed zone 2 within slotted liner,WELL-2,PASS,liner -50 to -2348 mRL
+feed zone 3 within track,WELL-2,PASS,-1900 to -1920 mRL (MEDIUM)
+feed zone 3 within slotted liner,WELL-2,PASS,liner -50 to -2348 mRL
+casing top = wellhead = first track point,WELL-2,PASS,"casing top 225, track top 225"
+liner bottom = track bottom,WELL-2,PASS,"liner bottom -2348, track bottom -2348"
+casing and liner overlap,WELL-2,PASS,liner top -50 >= casing shoe -100
+own column search = well-to-block file,WELL-2,PASS,0/33 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-2,PASS,0/33 points outside their block's layer
+wellhead below / at model surface,WELL-2,PASS,"wellhead 225 mRL, model surface 260 mRL"
+survey within track,WELL-3,PASS,survey 164 to -2887 mRL; track 164 to -2887 mRL
+survey reaches wellhead,WELL-3,PASS,top survey point 164 mRL vs wellhead 164 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-3,PASS,deepest survey point -2887 mRL vs track bottom -2887 mRL
+feed zone 1 within track,WELL-3,PASS,-310 to -360 mRL (HIGH)
+feed zone 1 within slotted liner,WELL-3,PASS,liner -200 to -2887 mRL
+feed zone 2 within track,WELL-3,PASS,-820 to -870 mRL (MEDIUM)
+feed zone 2 within slotted liner,WELL-3,PASS,liner -200 to -2887 mRL
+casing top = wellhead = first track point,WELL-3,PASS,"casing top 164, track top 164"
+liner bottom = track bottom,WELL-3,PASS,"liner bottom -2887, track bottom -2887"
+casing and liner overlap,WELL-3,PASS,liner top -200 >= casing shoe -250
+own column search = well-to-block file,WELL-3,PASS,0/30 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-3,PASS,0/30 points outside their block's layer
+wellhead below / at model surface,WELL-3,PASS,"wellhead 164 mRL, model surface 180 mRL"
+survey within track,WELL-4,PASS,survey 230 to -750 mRL; track 340 to -750 mRL
+survey reaches wellhead,WELL-4,FLAG,top survey point 230 mRL vs wellhead 340 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-4,PASS,deepest survey point -750 mRL vs track bottom -750 mRL
+feed zone 1 within track,WELL-4,PASS,-630 to -680 mRL (MEDIUM)
+feed zone 1 within slotted liner,WELL-4,PASS,liner -450 to -3251 mRL
+casing top = wellhead = first track point,WELL-4,PASS,"casing top 340, track top 340"
+liner bottom = track bottom,WELL-4,FLAG,"liner bottom -3251, track bottom -750"
+casing and liner overlap,WELL-4,PASS,liner top -450 >= casing shoe -500
+own column search = well-to-block file,WELL-4,PASS,0/22 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-4,PASS,0/22 points outside their block's layer
+wellhead below / at model surface,WELL-4,PASS,"wellhead 340 mRL, model surface 340 mRL"
+survey within track,WELL-5,PASS,survey 93 to -2595 mRL; track 93 to -2595 mRL
+survey reaches wellhead,WELL-5,PASS,top survey point 93 mRL vs wellhead 93 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-5,PASS,deepest survey point -2595 mRL vs track bottom -2595 mRL
+feed zone 1 within track,WELL-5,PASS,-1300 to -1350 mRL (MEDIUM)
+feed zone 1 within slotted liner,WELL-5,PASS,liner -950 to -2595 mRL
+feed zone 2 within track,WELL-5,PASS,-1500 to -1550 mRL (MEDIUM)
+feed zone 2 within slotted liner,WELL-5,PASS,liner -950 to -2595 mRL
+casing top = wellhead = first track point,WELL-5,PASS,"casing top 93, track top 93"
+liner bottom = track bottom,WELL-5,PASS,"liner bottom -2595, track bottom -2595"
+casing and liner overlap,WELL-5,PASS,liner top -950 >= casing shoe -1000
+own column search = well-to-block file,WELL-5,PASS,0/26 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-5,PASS,0/26 points outside their block's layer
+wellhead below / at model surface,WELL-5,PASS,"wellhead 93 mRL, model surface 140 mRL"
+survey within track,WELL-6,PASS,survey 147 to -2359 mRL; track 147 to -2359 mRL
+survey reaches wellhead,WELL-6,PASS,top survey point 147 mRL vs wellhead 147 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-6,PASS,deepest survey point -2359 mRL vs track bottom -2359 mRL
+feed zone 1 within track,WELL-6,PASS,-460 to -490 mRL (HIGH)
+feed zone 1 within slotted liner,WELL-6,PASS,liner -390 to -2359 mRL
+feed zone 2 within track,WELL-6,PASS,-1100 to -1150 mRL (HIGH)
+feed zone 2 within slotted liner,WELL-6,PASS,liner -390 to -2359 mRL
+casing top = wellhead = first track point,WELL-6,PASS,"casing top 147, track top 147"
+liner bottom = track bottom,WELL-6,PASS,"liner bottom -2359, track bottom -2359"
+casing and liner overlap,WELL-6,PASS,liner top -390 >= casing shoe -440
+own column search = well-to-block file,WELL-6,PASS,0/28 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-6,PASS,0/28 points outside their block's layer
+wellhead below / at model surface,WELL-6,PASS,"wellhead 147 mRL, model surface 160 mRL"
+survey within track,WELL-7,PASS,survey 190 to -2762 mRL; track 190 to -2762 mRL
+survey reaches wellhead,WELL-7,PASS,top survey point 190 mRL vs wellhead 190 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-7,PASS,deepest survey point -2762 mRL vs track bottom -2762 mRL
+feed zone 1 within track,WELL-7,PASS,-610 to -650 mRL (HIGH)
+feed zone 1 within slotted liner,WELL-7,PASS,liner -390 to -2762 mRL
+feed zone 2 within track,WELL-7,PASS,-1300 to -1350 mRL (HIGH)
+feed zone 2 within slotted liner,WELL-7,PASS,liner -390 to -2762 mRL
+casing top = wellhead = first track point,WELL-7,PASS,"casing top 190, track top 190"
+liner bottom = track bottom,WELL-7,PASS,"liner bottom -2762, track bottom -2762"
+casing and liner overlap,WELL-7,PASS,liner top -390 >= casing shoe -440
+own column search = well-to-block file,WELL-7,PASS,0/32 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-7,PASS,0/32 points outside their block's layer
+wellhead below / at model surface,WELL-7,PASS,"wellhead 190 mRL, model surface 240 mRL"
+survey within track,WELL-8,PASS,survey 176 to -2716.1 mRL; track 176 to -2716.1 mRL
+survey reaches wellhead,WELL-8,PASS,top survey point 176 mRL vs wellhead 176 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-8,PASS,deepest survey point -2716.1 mRL vs track bottom -2716.1 mRL
+feed zone 1 within track,WELL-8,PASS,-1100 to -1150 mRL (HIGH)
+feed zone 1 within slotted liner,WELL-8,PASS,liner -650 to -2716.1 mRL
+casing top = wellhead = first track point,WELL-8,PASS,"casing top 176, track top 176"
+liner bottom = track bottom,WELL-8,PASS,"liner bottom -2716.1, track bottom -2716.1"
+casing and liner overlap,WELL-8,PASS,liner top -650 >= casing shoe -700
+own column search = well-to-block file,WELL-8,PASS,0/29 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-8,PASS,0/29 points outside their block's layer
+wellhead below / at model surface,WELL-8,PASS,"wellhead 176 mRL, model surface 260 mRL"
+survey within track,WELL-9,PASS,survey 174 to -2427.1 mRL; track 174 to -2427.1 mRL
+survey reaches wellhead,WELL-9,PASS,top survey point 174 mRL vs wellhead 174 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-9,PASS,deepest survey point -2427.1 mRL vs track bottom -2427.1 mRL
+feed zone 1 within track,WELL-9,PASS,-520 to -550 mRL (LOW)
+feed zone 1 within slotted liner,WELL-9,PASS,liner -350 to -2427.1 mRL
+feed zone 2 within track,WELL-9,PASS,-830 to -845 mRL (MEDIUM)
+feed zone 2 within slotted liner,WELL-9,PASS,liner -350 to -2427.1 mRL
+casing top = wellhead = first track point,WELL-9,PASS,"casing top 174, track top 174"
+liner bottom = track bottom,WELL-9,PASS,"liner bottom -2427.1, track bottom -2427.1"
+casing and liner overlap,WELL-9,PASS,liner top -350 >= casing shoe -400
+own column search = well-to-block file,WELL-9,PASS,0/30 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-9,PASS,0/30 points outside their block's layer
+wellhead below / at model surface,WELL-9,PASS,"wellhead 174 mRL, model surface 220 mRL"
+survey within track,WELL-10,PASS,survey 210 to -350 mRL; track 260 to -350 mRL
+survey reaches wellhead,WELL-10,FLAG,top survey point 210 mRL vs wellhead 260 mRL (partial surveys start below wellhead)
+survey reaches total depth,WELL-10,PASS,deepest survey point -350 mRL vs track bottom -350 mRL
+feed zone 1 within track,WELL-10,PASS,-250 to -275 mRL (Synthetic)
+feed zone 1 within slotted liner,WELL-10,PASS,liner -175 to -350 mRL
+casing top = wellhead = first track point,WELL-10,PASS,"casing top 260, track top 260"
+liner bottom = track bottom,WELL-10,PASS,"liner bottom -350, track bottom -350"
+casing and liner overlap,WELL-10,PASS,liner top -175 >= casing shoe -200
+own column search = well-to-block file,WELL-10,PASS,0/17 survey points fall in a different column in my own polygon search
+block layer contains survey elevation,WELL-10,PASS,0/17 points outside their block's layer
+wellhead below / at model surface,WELL-10,PASS,"wellhead 260 mRL, model surface 260 mRL"

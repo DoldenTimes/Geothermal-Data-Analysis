@@ -2,11 +2,12 @@
 
 This repository analyses geothermal well data with AI agents (Claude Code). It turns downhole surveys and well geometry into **natural-state calibration targets** and a **conceptual model**, for a reservoir engineer or agent calibrating a numerical reservoir model.
 
-- **`CLAUDE.md`** holds the binding rules for agents. It is dataset-agnostic: it names *roles* of input, not files.
-- **This README** is for the people who prepare data. It sets out the **required file structure and formats** for `Baseline/`. Agents are told to ignore it, so the structure must be right in the data itself.
+- **The `geothermal-data-analysis` skill** (`.claude/skills/geothermal-data-analysis/`) holds the method and, by default, the output contract. `SKILL.md` is the procedure. `references/` holds the checks, physics, weights and figure style. `references/output_contract.md` is the default file layout. `references/known_formats.md` lists formats seen before. `scripts/check_deliverables.py` is the acceptance check.
+- **A project `CLAUDE.md` is optional.** If one is present it replaces the default output contract, but never the skill's evidence rules. This repository currently has none, so the defaults apply.
+- **This README** is for the people who prepare data. It sets out the **required file structure and formats** for `Baseline/`. The skill does not depend on it, so the structure must be right in the data itself.
 
 **Why the structure matters.**
-- Every run starts by listing `Baseline/` and assigning each file a role (`CLAUDE.md` §2.1). When the data follow this standard, that step is mechanical and the agent's effort goes into interpretation.
+- Every run starts by listing `Baseline/` and assigning each file a role (`references/discovery_and_inputs.md`). When the data follow this standard, that step is mechanical and the agent's effort goes into interpretation.
 - When they don't, each run has to reverse-engineer the layout, and runs diverge. In past runs, most of the differences between models came from parsing, not from interpretation.
 
 ---
@@ -15,25 +16,28 @@ This repository analyses geothermal well data with AI agents (Claude Code). It t
 
 ```
 <repository root>/
-├── CLAUDE.md                     Rules for agents
 ├── README.md                     This file: data standard
+├── .claude/skills/geothermal-data-analysis/
+│   ├── SKILL.md                  Procedure, precedence and principles
+│   ├── references/               Method (integrity, physics, interpretation, reporting),
+│   │                             output_contract.md (default layout), known_formats.md
+│   └── scripts/
+│       └── check_deliverables.py Acceptance check (provided; agents must not edit it)
 ├── Baseline/                     Input data. READ-ONLY during analysis
 │   └── <Project>/                One project (field + model) per folder; see §2
 ├── Scripts/
-│   ├── check_deliverables.py     Acceptance check (provided; agents must not edit it)
 │   └── natural_state_analysis.py Written by the agent in each run
-├── Output/                       Everything a run generates (CLAUDE.md §5)
-│   ├── Calibration_Input/        What the calibrator needs: report, target tables,
-│   │   │                         figures_index.csv
-│   │   └── figures/              Standard figures F1–F7 only (CLAUDE.md §8)
-│   ├── Additional_Output/        Supporting checks, intermediate tables, logs,
-│   │   │                         process log, acceptance-check output
-│   │   └── figures/              Extra figures, including any "[reference model]" figures
-│   └── CHANGELOG.md              History of CLAUDE.md and checker versions (maintained by hand)
-└── Logs/                         Earlier reports and notes. Ignored by agents
+└── Output/                       Everything a run generates (default contract)
+    ├── Calibration_Input/        What the calibrator needs: report, target tables,
+    │   │                         figures_index.csv
+    │   └── figures/              Standard figures F1–F7 only
+    └── Additional_Output/        Supporting checks, intermediate tables, logs,
+        │                         process log, acceptance-check output
+        └── figures/              Interpolated companion and extra figures,
+                                  including any "[reference model]" figures
 ```
 
-- **Output folders.** Agents write nothing loose in `Output/`: every generated file goes in `Calibration_Input/` or `Additional_Output/`. `Calibration_Input/` is the package to hand to whoever calibrates the model. Files you add by hand, such as `CHANGELOG.md`, may sit directly in `Output/`; the acceptance check ignores them.
+- **Output folders.** Agents write nothing loose in `Output/`: every generated file goes in `Calibration_Input/` or `Additional_Output/`. `Calibration_Input/` is the package to hand to whoever calibrates the model. Files you add by hand may sit directly in `Output/`; the acceptance check ignores them.
 
 - **One project at a time.** Keep a single `<Project>/` under `Baseline/` per analysis. If there are several, the inventory step has to decide which one is meant.
 - **Earlier runs** are kept in git history and on branches. A new run never reuses them.
@@ -68,7 +72,7 @@ Baseline/<Project>/
 └── Parameters/                             Production histories, scenarios → out_of_scope
 ```
 
-The arrows give the role each item should receive in the agent's `Output/Additional_Output/input_inventory.csv` (`CLAUDE.md` §2.2).
+The arrows give the role each item should receive in the agent's `Output/Additional_Output/input_inventory.csv` (`references/discovery_and_inputs.md`).
 
 **Naming rules**
 
@@ -83,7 +87,7 @@ The arrows give the role each item should receive in the agent's `Output/Additio
 
 ## 3. Required file formats
 
-These formats are what `CLAUDE.md` §3 tells agents to expect. **"Required"** means the analysis or the acceptance check depends on it. **"Tolerated"** means agents are told to cope with it, but it should be fixed in new data.
+These formats are what `references/known_formats.md` tells agents to expect. **"Required"** means the analysis or the acceptance check depends on it. **"Tolerated"** means agents are told to cope with it, but it should be fixed in new data.
 
 ### 3.1 Well file: `Data/Data_json/<Well>_data.json`
 
@@ -137,7 +141,7 @@ These formats are what `CLAUDE.md` §3 tells agents to expect. **"Required"** me
 | **Survey dates** are the actual logging date. A placeholder or file date is not acceptable: the natural-state test compares surveys with the gauge records | Required |
 | **`Source` and `Comment`** say where the data came from, and whether they are measured, processed or synthetic | Required |
 | Rows stored as **strings containing Python literals** (`"[-250, -270, 'LOW']"`) rather than JSON arrays | Tolerated. Prefer real JSON arrays |
-| Dates as `dd/mm/yyyy` | Required. (Agent outputs use ISO dates, `YYYY-MM-DD`, by CLAUDE.md §5.4; the conversion is the agent's job) |
+| Dates as `dd/mm/yyyy` | Required. (Agent outputs use ISO dates, `YYYY-MM-DD`, by `references/output_contract.md`; the conversion is the agent's job) |
 
 ### 3.2 Plain-column copies: `Data/Data_dat/*.dat`
 
@@ -162,8 +166,8 @@ These are two whitespace-separated numeric columns, with no header. They must eq
 
 Every listed well must have a `<Well>_data.json`, and there must be no JSON file for a well that is not listed.
 
-- **Order matters.** The order of wells in this file sets the row order of every output table and each well's colour in every figure (CLAUDE.md §5.4, §8.1). List the wells in a sensible order, for example by area or by number, and keep it stable between datasets you want to compare.
-- **Groups.** Each group produces a small-multiples profile figure, `profile_panels_<group>.png` (CLAUDE.md §8, F2). Use short group names without spaces, and group wells that belong together spatially (for example by sector of the field).
+- **Order matters.** The order of wells in this file sets the row order of every output table and each well's colour in every figure (`references/output_contract.md`, `references/deliverables_and_figures.md`). List the wells in a sensible order, for example by area or by number, and keep it stable between datasets you want to compare.
+- **Groups.** Each group produces a small-multiples profile figure, `profile_panels_<group>.png` (`references/output_contract.md`, F2). Use short group names without spaces, and group wells that belong together spatially (for example by sector of the field).
 
 ### 3.4 Map features: `Data/Mapping/Mapping.json`
 
@@ -223,7 +227,7 @@ Rock types, boundary conditions, natural-state input and results, and set-up fil
 
 **Requirements:** Python 3 with numpy, matplotlib and pandas. No IF97 package is needed: the analysis implements IAPWS-IF97 itself, and the acceptance check has its own independent implementation.
 
-An agent run, following `CLAUDE.md`:
+An agent run, following the skill (and a project `CLAUDE.md`, if one exists):
 1. Lists `Baseline/` and writes `Output/Additional_Output/input_inventory.csv`.
 2. Writes `Scripts/natural_state_analysis.py`, then runs it from the repository root:
 
@@ -234,13 +238,13 @@ An agent run, following `CLAUDE.md`:
 3. Runs the acceptance check, which must finish with no FAIL. It writes its result to `Output/Additional_Output/acceptance_check.txt`:
 
    ```powershell
-   python Scripts/check_deliverables.py --rerun
+   python .claude/skills/geothermal-data-analysis/scripts/check_deliverables.py --rerun
    ```
 
 4. Writes `Output/Additional_Output/process_log.md`, including the acceptance-check output.
 
-The required output files, their folders and their exact columns are defined in `CLAUDE.md` §5, and the standard figures in §8. They are not repeated here, so that there is one source of truth.
+The default output files, their folders and their exact columns are defined in `references/output_contract.md`, and the figure style in `references/deliverables_and_figures.md`. They are not repeated here, so that there is one source of truth.
 - **What to hand to the calibrator:** the folder `Output/Calibration_Input/`. Its main report, `NS_data_interpretation.md`, stands on its own.
 - **What to read to audit a run:** `Output/Additional_Output/`, starting with `process_log.md` and `acceptance_check.txt`.
-- **What changed between instruction versions:** `Output/CHANGELOG.md`.
+- **If a project supplies its own contract or checker,** that replaces the defaults above, and the run's process log records the departure.
 

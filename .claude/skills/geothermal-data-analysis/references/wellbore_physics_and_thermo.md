@@ -29,3 +29,11 @@ Purpose: test whether measured pressure gradients are consistent with the water 
 - Gravity or unit convention (it would act at every depth).
 - Two-phase fluid (it makes the column lighter, not heavier).
 - Rounding.
+
+
+**Unexplained super-hydrostatic intervals.** Apply this when an interval's ratio exceeds 1 beyond the rounding uncertainty, or its implied density exceeds that of cold water, and the checks above do not explain it. Treat it as unresolved and do not present any explanation as fact.
+1. **Report the pattern.** State which wells and bands are affected, the ratio range, and how it relates to well temperature and to the casing shoe.
+2. **List at least two candidate causes.** Tag each `[interp]` and say what additional data would distinguish them. Do not rely on a single explanation. Examples, as illustrations only: a measurement or wellbore effect, or a real pressure excess in the formation.
+3. **Bound the datum and unit error.** Report the open-hole ratio range as the limit on any datum or convention error. Do not set a threshold for "close enough" without stating its reason.
+4. **No structural conclusion from the anomaly alone.** You may say what the data are compatible with. Do not specify permeability or an upflow location from it.
+5. **Calibration treatment is separate from cause.** Pressure targets exist only at feed zones, so intervals in the affected band get no pressure weight whichever cause is correct. List the anomaly as a data-quality issue and rank it by its effect on shallow pressure.

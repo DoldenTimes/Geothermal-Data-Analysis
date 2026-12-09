@@ -11,6 +11,7 @@ This skill carries the *method*: what to check, in what order, how to read the p
 1. The user's request and any project instructions (a CLAUDE.md, a spec, a template, a checker script) decide file locations, names, columns, formats, thresholds and figure layouts. Follow them exactly.
 2. Where they are silent, use the defaults in `references/`. Defaults are marked **[default]** so they can be overridden and recorded as such.
 3. If project instructions conflict with this skill, follow the project and note the departure in the log.
+4. A project contract replaces `references/output_contract.md`, but never the evidence rules in Principles.
 
 ## Principles
 - **Data versus reference.** Measurements, well design and mapped features are evidence. Reference or starting-model content (rock properties, boundary conditions, simulated results) is context only and never evidence. Label it as reference model wherever it appears.
@@ -23,14 +24,14 @@ This skill carries the *method*: what to check, in what order, how to read the p
 - **Look at what you produce.** Open every figure and check it renders, is readable and has labels on the right objects.
 
 ## Workflow
-0. **Set the contract.** Before analysing, establish from the request and project files: where inputs live and which are read-only; where outputs go; required deliverables and schemas; any checker or acceptance test to run; the audience; and scope (natural state only unless told otherwise). If something that changes the work is unclear, ask. Otherwise choose a sensible default and record it.
-1. **Discover and inventory** (`references/discovery_and_inputs.md`). Find every input, assign each a role, flag unclear ones, and confirm that your assumed formats match the files.
+0. **Set the contract.** Before analysing, establish from the request and project files: where inputs live and which are read-only; where outputs go; required deliverables and schemas; any checker or acceptance test to run; the audience; and scope (natural state only unless told otherwise). If something that changes the work is unclear, ask. Otherwise choose a sensible default and record it. If no project contract exists, adopt `references/output_contract.md` and record that you did.
+1. **Discover and inventory** (`references/discovery_and_inputs.md`). Find every input, assign each a role, flag unclear ones, and confirm that your assumed formats match the files (`references/known_formats.md` lists formats seen before, as hypotheses).
 2. **Integrity and cross-checks** (`references/integrity_and_timing.md`). Compare redundant sources, check geometry and design consistency.
 3. **Natural-state representativeness** (`references/integrity_and_timing.md`). Decide, per well, whether each survey represents pre-production conditions, with a verdict and confidence.
 4. **Physics and thermodynamics** (`references/wellbore_physics_and_thermo.md`). Read profiles correctly, use a validated steam-table implementation, test hydrostatics and boiling margins.
 5. **Interpretation** (`references/interpretation_for_calibration.md`). Per-well characteristics, lateral structure, regimes, conceptual model, targets and weights.
 6. **Deliver** (`references/deliverables_and_figures.md`). Tables, figures and a report in whatever structure the contract requires, produced by a script.
-7. **Verify and log** (`references/reporting_and_verification.md`). Run any provided checker, self-check geometry, try to disprove your conclusions, and keep a process log.
+7. **Verify and log** (`references/reporting_and_verification.md`). Run the project's checker, or `scripts/check_deliverables.py` if the default contract is in use, self-check geometry, try to disprove your conclusions, and keep a process log.
 
 ## Done means
 - Every input accounted for; unclear roles recorded.

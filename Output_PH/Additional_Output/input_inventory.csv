@@ -1,0 +1,75 @@
+role,path,note
+field_totals,Baseline/Teaching_Model_3D/Data/Area_data.json,field steam flow and power
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Wel10_-250.0_transient_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Wel10_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Wel10_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Wel10_production_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Wel10_transient_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well1_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well1_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well2_-750.0_transient_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well2_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well2_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well2_production_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well2_transient_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well3_-550.0_transient_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well3_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well3_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well3_production_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well3_transient_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well4_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well4_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well4_injection_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well4_injection_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well5_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well5_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well5_injection_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well5_injection_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well6_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well6_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well7_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well7_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well8_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well8_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well8_injection_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well8_injection_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well9_-675.0_transient_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well9_downhole_pressure.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well9_downhole_temperature.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well9_production_mass_flow.dat,"plain-column copy, cross-check only"
+well_data_dat,Baseline/Teaching_Model_3D/Data/Data_dat/Well9_transient_enthalpy.dat,"plain-column copy, cross-check only"
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-10_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-1_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-2_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-3_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-4_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-5_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-6_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-7_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-8_data.json,structured well data
+well_data_json,Baseline/Teaching_Model_3D/Data/Data_json/WELL-9_data.json,structured well data
+well_groups,Baseline/Teaching_Model_3D/Data/Groups_data.json,well list
+mapping,Baseline/Teaching_Model_3D/Data/Mapping/Mapping.json,faults and surface water
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Downhole_pressure.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Downhole_temperature.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Wel10.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well2.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well3.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well4.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well5.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well8.json,series pointers with absolute paths from another machine; not data
+plotting_config,Baseline/Teaching_Model_3D/Data/Plotting/Well9.json,series pointers with absolute paths from another machine; not data
+out_of_scope,Baseline/Teaching_Model_3D/Models/TE14515/FutureScenarios/000/currentFSSetup.json,"forecast scenario set-up, not read"
+reference_results,Baseline/Teaching_Model_3D/Models/TE14515/NaturalState/TE14515_NS_000.dat,"reference model natural state, context only"
+reference_results,Baseline/Teaching_Model_3D/Models/TE14515/NaturalState/TE14515_NS_000.incon,"reference model natural state, context only"
+reference_results,Baseline/Teaching_Model_3D/Models/TE14515/NaturalState/currentNSSetup.json,"reference model natural state, context only"
+run_setup,Baseline/Teaching_Model_3D/Models/TE14515/Production/currentPRSetup.json,"history period, separator pressure, steam-to-power factor"
+reference_other,Baseline/Teaching_Model_3D/Models/TE14515/currentGeomSetup.json,"reference model configuration, context only"
+reference_other,Baseline/Teaching_Model_3D/Models/TE14515/gTE14515.auxjson,"reference model configuration, context only"
+geometry_dat,Baseline/Teaching_Model_3D/Models/TE14515/gTE14515.dat,grid file
+reference_bc,Baseline/Teaching_Model_3D/Models/TE14515/gTE14515_boundary_conditions.json,"reference model, context only"
+reference_rock,Baseline/Teaching_Model_3D/Models/TE14515/gTE14515_dict_rocktype.json,"reference model, context only"
+well_blocks_json,Baseline/Teaching_Model_3D/Models/TE14515/gTE14515_wells.json,geometry authority for blocks
+feedzone_allocation_workbook,Baseline/Teaching_Model_3D/Parameters/ProductionHistory/000/3D_Model_Monitor_000.xlsx,"feed-zone proportions by date, well type, monitor wells"
+feedzone_allocation_workbook,Baseline/Teaching_Model_3D/Parameters/ProductionHistory/000/3D_Model_Production_000.xlsx,"feed-zone proportions by date, well type, monitor wells"
+feedzone_allocation_workbook,Baseline/Teaching_Model_3D/Parameters/ProductionHistory/000/3D_Model_Reinjection_000.xlsx,"feed-zone proportions by date, well type, monitor wells"

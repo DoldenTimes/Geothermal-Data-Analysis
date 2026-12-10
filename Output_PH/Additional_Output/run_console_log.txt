@@ -1,0 +1,5 @@
+IF97 validation passed
+inputs: Baseline\Teaching_Model_3D
+producers ['WELL-2', 'WELL-3', 'WELL-9', 'WELL-10'] injectors ['WELL-4', 'WELL-5', 'WELL-8'] monitors ['WELL-1', 'WELL-6', 'WELL-7']
+history 2014-01-01 2025-01-01 validation from 2022-01-01
+done

@@ -1,0 +1,11 @@
+well,role,first_date,last_date,n_points,longest_gap_days,cum_mass_Mt,mean_flow_kgs,flow_first_year_kgs,flow_last_year_kgs,h_first_kJkg,h_last_kJkg,h_slope_kJkg_per_yr,h_state_first,h_state_last,P_first_bar,P_last_bar,drawdown_bar,rate_first_year_bar_per_yr,rate_last3_bar_per_yr,P_inf_bar,tau_yr,fit_rms_bar,T_inj_degC,survey_epoch,survey_confidence,h_slope_se
+WELL-1,monitor,,,,,,,,,,,,,,,,,,,,,,,unresolved,low,
+WELL-2,producer,2014-01-01,2024-12-31,133,31,27.825,80.21,83.03,79.07,1301.6,1286.6,-1.47,liquid,liquid,98.3,80.6,17.7,-9.11,-0.7,82.07,1.86,1.0,,initial,high,0.22
+WELL-3,producer,2014-01-01,2024-12-31,133,31,40.085,115.61,131.22,111.68,1087.9,1065.9,-0.91,liquid,liquid,80.8,63.9,16.9,-8.21,-0.7,65.27,2.07,0.95,,initial,high,0.56
+WELL-4,injector,2014-01-01,2024-12-31,133,31,33.25,95.91,102.31,94.4,,,,,,,,,,,,,,78.3,initial,medium,
+WELL-5,injector,2014-01-01,2024-12-31,133,31,33.224,95.76,100.77,94.4,,,,,,,,,,,,,,77.2,unresolved,low,
+WELL-6,monitor,,,,,,,,,,,,,,,,,,,,,,,unresolved,low,
+WELL-7,monitor,,,,,,,,,,,,,,,,,,,,,,,initial,medium,
+WELL-8,injector,2014-01-01,2024-12-31,133,31,33.224,95.76,100.77,94.4,,,,,,,,,,,,,,77.5,unresolved,low,
+WELL-9,producer,2014-01-01,2024-12-31,133,31,63.887,184.21,191.15,180.66,929.6,938.0,1.46,liquid,liquid,89.2,69.6,19.6,-11.51,-0.6,71.26,1.36,1.09,,initial,medium,0.23
+WELL-10,producer,2019-12-01,2024-12-31,62,31,1.145,7.02,5.9,6.23,2680.9,2643.6,-8.66,two_phase,two_phase,48.7,44.8,3.9,-1.2,-0.5,43.25,4.08,0.05,,unresolved,low,10.92

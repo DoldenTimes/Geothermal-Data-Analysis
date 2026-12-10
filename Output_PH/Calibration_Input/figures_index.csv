@@ -1,0 +1,14 @@
+figure_id,file,shows,wells,period,data_sources,claim_type
+H1,figures/field_overview.png,Well positions by role with mapped features,all,2014-2024,Data_json tracks; Mapping.json,obs
+H2,figures/rates_WELL-2.png,WELL-2 mass flow and enthalpy through time,WELL-2,2014-2024,Data_json,obs
+H2,figures/rates_WELL-3.png,WELL-3 mass flow and enthalpy through time,WELL-3,2014-2024,Data_json,obs
+H2,figures/rates_WELL-9.png,WELL-9 mass flow and enthalpy through time,WELL-9,2014-2024,Data_json,obs
+H2,figures/rates_WELL-10.png,WELL-10 mass flow and enthalpy through time,WELL-10,2014-2024,Data_json,obs
+H2,figures/rates_WELL-4.png,WELL-4 mass flow and enthalpy through time,WELL-4,2014-2024,Data_json,obs
+H2,figures/rates_WELL-5.png,WELL-5 mass flow and enthalpy through time,WELL-5,2014-2024,Data_json,obs
+H2,figures/rates_WELL-8.png,WELL-8 mass flow and enthalpy through time,WELL-8,2014-2024,Data_json,obs
+H3,figures/field_balance.png,"Production, injection, net, reinjection fraction, steam closure",all,2014-2024,Data_json; Area_data.json,mixed
+H4,figures/pressure_history.png,Transient pressure by producer with fitted decline,WELL-2;WELL-3;WELL-9;WELL-10,2014-2024,Data_json Transient_Pressure,mixed
+H5,figures/enthalpy_state.png,Discharge enthalpy against saturation enthalpies,WELL-2;WELL-3;WELL-9;WELL-10,2014-2024,Data_json; IF97,mixed
+H6,figures/survey_epoch.png,Survey epoch test per gauged well,WELL-2;WELL-3;WELL-9;WELL-10,2014-2025,Data_json surveys and transient pressure,obs
+H7,figures/response_model.png,Drawdown by producer and untested injector links,all,2014-2024,well_history_summary.csv,interp

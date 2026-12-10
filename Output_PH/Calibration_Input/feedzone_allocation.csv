@@ -1,0 +1,13 @@
+well,type,date,feedzone,proportion,top_mRL,bottom_mRL,mid_mRL,quality,block
+WELL-2,production,2014-01-01,1,0.035,-250.0,-270.0,-260.0,LOW,ajf54
+WELL-2,production,2014-01-01,2,0.534,-720.0,-770.0,-745.0,HIGH,ajf59
+WELL-2,production,2014-01-01,3,0.431,-1900.0,-1920.0,-1910.0,MEDIUM,ajf66
+WELL-3,production,2014-01-01,1,0.45,-310.0,-360.0,-335.0,HIGH,asd55
+WELL-3,production,2014-01-01,2,0.55,-820.0,-870.0,-845.0,MEDIUM,asd60
+WELL-4,injection,2014-01-01,1,1.0,-630.0,-680.0,-655.0,MEDIUM,aop58
+WELL-5,injection,2014-01-01,1,0.5,-1300.0,-1350.0,-1325.0,MEDIUM,arc63
+WELL-5,injection,2014-01-01,2,0.5,-1500.0,-1550.0,-1525.0,MEDIUM,arc64
+WELL-8,injection,2014-01-01,1,1.0,-1100.0,-1150.0,-1125.0,HIGH,ana62
+WELL-9,production,2014-01-01,1,0.45,-520.0,-550.0,-535.0,LOW,ajj57
+WELL-9,production,2014-01-01,2,0.55,-830.0,-845.0,-837.5,MEDIUM,ajq60
+WELL-10,production,2014-01-01,1,1.0,-250.0,-275.0,-262.5,Synthetic,arz54

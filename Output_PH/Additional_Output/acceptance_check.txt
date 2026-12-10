@@ -1,0 +1,23 @@
+I1  PASS  every input file is covered by the inventory
+F1  PASS  all required files exist
+F2  PASS  13 figures indexed
+F3  PASS  placement ok
+S1  PASS  columns ok
+S2  PASS  UTF-8, LF, ISO dates
+S3  PASS  row order ok
+C1  PASS  flows non-negative, types valid
+C2  PASS  targets table valid
+C3  PASS  forcing and targets disjoint
+C4  PASS  single reference date 2013-12-31 (spread 0 d)
+C5  PASS  78 calibration, 44 validation rows, split in time
+C6  PASS  IF97 verified; enthalpy states reproduced
+B1  PASS  steam ratio 0.984-1.019
+B2  PASS  mass terms consistent
+W1  PASS  weights valid
+W2  PASS  epochs consistent and weights vary
+R4  PASS  no template text
+R1  PASS  6/122 report numbers not found in any table (5%)
+R2  PASS  script writes the report
+R3  PASS  clean re-run reproduces all outputs
+P1  PASS  process log complete
+SUMMARY: 0 FAIL, 0 WARN, 22 PASS

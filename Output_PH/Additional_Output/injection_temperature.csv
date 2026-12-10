@@ -1,0 +1,4 @@
+well,enthalpy_kJkg,pressure_bar,temperature_degC,flow_range_kgs
+WELL-4,335.0,91.7,78.3,89.6-110.0
+WELL-5,335.0,148.1,77.2,89.6-104.2
+WELL-8,335.0,132.0,77.5,89.6-104.2

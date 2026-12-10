@@ -1,0 +1,5 @@
+well,elevation_mRL,P0_bar,P_inf_bar,tau_yr,rms_bar,n_points,form,verdict
+WELL-2,-750.0,98.3,82.07,1.86,1.0,12,exponential to asymptote,not exponential within rounding
+WELL-3,-550.0,80.8,65.27,2.07,0.95,12,exponential to asymptote,not exponential within rounding
+WELL-9,-675.0,89.2,71.26,1.36,1.09,12,exponential to asymptote,not exponential within rounding
+WELL-10,-250.0,48.7,43.25,4.08,0.05,6,exponential to asymptote,fits within 1.5x rounding

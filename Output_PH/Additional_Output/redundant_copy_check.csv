@@ -1,0 +1,19 @@
+well,quantity,n_json,n_dat,max_abs_value_diff,max_time_diff_yr,sign_json,sign_dat,verdict
+WELL-2,P_transient,12,12,0.0,0.0014,1,1,ok
+WELL-2,h_discharge,23,23,0.0,0.0024,1,1,ok
+WELL-2,mass_flow_prod,133,133,0.0,0.0041,1,-1,ok (sign normalised)
+WELL-3,P_transient,12,12,0.0,0.0014,1,1,ok
+WELL-3,h_discharge,23,23,0.0,0.0024,1,1,ok
+WELL-3,mass_flow_prod,133,133,0.0,0.0041,1,-1,ok (sign normalised)
+WELL-4,h_injection,133,133,0.0,0.0041,1,1,ok
+WELL-4,mass_flow_inj,133,133,0.0,0.0041,1,1,ok
+WELL-5,h_injection,133,133,0.0,0.0041,1,1,ok
+WELL-5,mass_flow_inj,133,133,0.0,0.0041,1,1,ok
+WELL-8,h_injection,133,133,0.0,0.0041,1,1,ok
+WELL-8,mass_flow_inj,133,133,0.0,0.0041,1,1,ok
+WELL-9,P_transient,12,12,0.0,0.0014,1,1,ok
+WELL-9,h_discharge,23,23,0.0,0.0024,1,1,ok
+WELL-9,mass_flow_prod,133,133,0.0,0.0041,1,-1,ok (sign normalised)
+WELL-10,P_transient,6,6,0.0,0.0014,1,1,ok
+WELL-10,h_discharge,11,11,0.0,0.0024,1,1,ok
+WELL-10,mass_flow_prod,62,62,0.0,0.0041,1,-1,ok (sign normalised)

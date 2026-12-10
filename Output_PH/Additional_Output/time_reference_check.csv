@@ -1,0 +1,6 @@
+source,reference_date,days_per_year,max_residual_yr,verdict
+injection_enthalpy.dat,2014-01-01,365.25,0.0041,convention difference
+injection_mass_flow.dat,2014-01-01,365.25,0.0041,convention difference
+production_mass_flow.dat,2014-01-01,365.25,0.0041,convention difference
+transient_enthalpy.dat,2014-01-01,365.25,0.0024,convention difference
+transient_pressure.dat,2014-01-01,365.25,0.0014,convention difference

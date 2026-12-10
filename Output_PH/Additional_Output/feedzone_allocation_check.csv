@@ -1,0 +1,11 @@
+well,type,n_feedzones_design,n_columns,sum_min,sum_max,n_dates,verdict
+WELL-1,monitor,2,0,,,0,no allocation (monitor)
+WELL-2,production,3,3,1.0,1.0,1,ok
+WELL-3,production,2,2,1.0,1.0,1,ok
+WELL-4,injection,1,1,1.0,1.0,1,ok
+WELL-5,injection,2,2,1.0,1.0,1,ok
+WELL-6,monitor,2,0,,,0,no allocation (monitor)
+WELL-7,monitor,2,0,,,0,no allocation (monitor)
+WELL-8,injection,1,1,1.0,1.0,1,ok
+WELL-9,production,2,2,1.0,1.0,1,ok
+WELL-10,production,1,1,1.0,1.0,1,ok

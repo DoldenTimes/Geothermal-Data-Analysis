@@ -1,0 +1,39 @@
+well,quantity,role,reason,n_points,first_date,last_date
+WELL-1,P_downhole,context,survey epoch unresolved: never a target,0,2015-07-29,2015-07-29
+WELL-1,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-2,mass_flow,forcing,imposed on the production generator,133,2014-01-01,2024-12-31
+WELL-2,h_discharge,target,computed by the model from feed-zone state (generator type not confirmed),23,2014-01-01,2025-01-01
+WELL-2,P_transient,target,reservoir pressure response,12,2014-01-01,2025-01-01
+WELL-2,P_downhole,context,"survey epoch initial: initial-state check, not a history target",0,2015-07-29,2015-07-29
+WELL-2,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-3,mass_flow,forcing,imposed on the production generator,133,2014-01-01,2024-12-31
+WELL-3,h_discharge,target,computed by the model from feed-zone state (generator type not confirmed),23,2014-01-01,2025-01-01
+WELL-3,P_transient,target,reservoir pressure response,12,2014-01-01,2025-01-01
+WELL-3,P_downhole,context,"survey epoch initial: initial-state check, not a history target",0,2015-07-29,2015-07-29
+WELL-3,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-4,mass_flow,forcing,imposed on the injection generator,133,2014-01-01,2024-12-31
+WELL-4,h_injection,forcing,injectate enthalpy imposed,133,2014-01-01,2024-12-31
+WELL-4,P_downhole,context,"survey epoch initial: initial-state check, not a history target",0,2015-07-29,2015-07-29
+WELL-4,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-5,mass_flow,forcing,imposed on the injection generator,133,2014-01-01,2024-12-31
+WELL-5,h_injection,forcing,injectate enthalpy imposed,133,2014-01-01,2024-12-31
+WELL-5,P_downhole,context,survey epoch unresolved: never a target,0,2015-07-29,2015-07-29
+WELL-5,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-6,P_downhole,context,survey epoch unresolved: never a target,0,2015-07-29,2015-07-29
+WELL-6,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-7,P_downhole,context,"survey epoch initial: initial-state check, not a history target",0,2015-07-29,2015-07-29
+WELL-7,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-8,mass_flow,forcing,imposed on the injection generator,133,2014-01-01,2024-12-31
+WELL-8,h_injection,forcing,injectate enthalpy imposed,133,2014-01-01,2024-12-31
+WELL-8,P_downhole,context,survey epoch unresolved: never a target,0,2015-07-29,2015-07-29
+WELL-8,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-9,mass_flow,forcing,imposed on the production generator,133,2014-01-01,2024-12-31
+WELL-9,h_discharge,target,computed by the model from feed-zone state (generator type not confirmed),23,2014-01-01,2025-01-01
+WELL-9,P_transient,target,reservoir pressure response,12,2014-01-01,2025-01-01
+WELL-9,P_downhole,context,"survey epoch initial: initial-state check, not a history target",0,2015-07-29,2015-07-29
+WELL-9,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29
+WELL-10,mass_flow,forcing,imposed on the production generator,62,2019-12-01,2024-12-31
+WELL-10,h_discharge,target,computed by the model from feed-zone state (generator type not confirmed),11,2020-01-01,2025-01-01
+WELL-10,P_transient,target,reservoir pressure response,6,2020-01-01,2025-01-01
+WELL-10,P_downhole,context,survey epoch unresolved: never a target,0,2015-07-29,2015-07-29
+WELL-10,T_downhole,context,temperature survey inherits the pressure epoch verdict,0,2015-07-29,2015-07-29

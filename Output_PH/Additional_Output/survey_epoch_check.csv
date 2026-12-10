@@ -1,0 +1,11 @@
+well,survey_date_label,gauge_elevation_mRL,survey_P_at_gauge_bar,nearest_transient_date,nearest_transient_P_bar,diff_bar,verdict,confidence
+WELL-1,2015-07-29,,,,,,unresolved,low
+WELL-2,2015-07-29,-750.0,98.2,2014-01-01,98.3,-0.1,initial,high
+WELL-3,2015-07-29,-550.0,80.7,2014-01-01,80.8,-0.1,initial,high
+WELL-4,2015-07-29,-655.0,91.7,,89.15,2.55,initial,medium
+WELL-5,2015-07-29,,,,,,unresolved,low
+WELL-6,2015-07-29,,,,,,unresolved,low
+WELL-7,2015-07-29,-630.0,86.0,,87.01,-1.01,initial,medium
+WELL-8,2015-07-29,,,,,,unresolved,low
+WELL-9,2015-07-29,-675.0,91.25,2014-01-01,89.2,2.05,initial,medium
+WELL-10,2015-07-29,-250.0,56.7,2020-01-01,48.7,8.0,unresolved,low
